@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "AtividadeEAD04.12/1.0.0": {
+        "runtime": {
+          "AtividadeEAD04.12.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AtividadeEAD04.12/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
